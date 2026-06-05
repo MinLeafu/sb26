@@ -1,4 +1,3 @@
-print("Hello, world!")
+print("Hello, earth!")
 print("yes")
 print("no")
-print("idk")
