@@ -1,3 +1,3 @@
-print("Hello, world!")
+print("Hello, universe!")
 print("yes")
 print("maybe")
